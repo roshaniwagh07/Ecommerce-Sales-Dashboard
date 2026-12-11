@@ -120,7 +120,7 @@ This project uses the **Brazilian E-commerce Public Dataset by Olist**, which co
 ## 🙋‍♀️ Author
 
 **Roshani Wagh**
-Aspiring Aspiring Data Scientist | Python | SQL | Machine Learning | Power BI
+Aspiring Data Scientist | Python | SQL | Machine Learning | Power BI
 
 ---
 
